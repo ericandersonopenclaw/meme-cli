@@ -1,0 +1,1 @@
+{"name": "meme-cli", "version": "0.1.0", "description": "CLI for random memes", "bin": {"meme": "./meme.js"}, "main": "meme.js", "scripts": {"start": "node meme.js"}, "keywords": ["meme", "funny", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
